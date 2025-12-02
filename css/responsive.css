@@ -1,1 +1,37 @@
-/* Soluzione qui */
+@media screen and (min-width: 768px) {
+  #topbar {
+    justify-content: flex-start;
+  }
+
+  main {
+    padding: 40px;
+  }
+
+  .recipe-name {
+    font-size: 2rem;
+  }
+
+  .recipe-origin {
+    display: inline;
+  }
+
+  .quick-notes ul {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .quick-notes li {
+    flex-basis: 205px;
+  }
+}
+
+/*Modalità Tablet (sopra i 768px)
+
+✔️ Il logo nell'header si allinea a sinistra
+✔️ Il padding del contenuto principale della pagina aumenta
+✔️ Compare il testo "(Dolce Tradizionale)"
+✔️ La grandezza del titolo diventa più grande
+✔️ Le informazioni della ricetta sotto il video si dispongono a griglia
+I bottoni social si allargano
+compare il banner pubblicitario
+l'immagine nella descrizione della ricetta viene circondata dal testo*/
