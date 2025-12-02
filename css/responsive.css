@@ -1,3 +1,15 @@
+/*! RESPONSIVE LARGE MOBILE  */
+@media screen and (min-width: 576px) {
+  .clearfix > img {
+    float: left;
+    margin-right: 0.7rem;
+  }
+
+  .btn {
+    flex-grow: 1;
+  }
+}
+
 /*! RESPONSIVE TABLET  */
 @media screen and (min-width: 768px) {
   #topbar {
@@ -25,25 +37,13 @@
     flex-basis: 205px;
   }
 
-  .btn {
-    flex-grow: 1;
-  }
-
   .ads {
     display: block;
-  }
-
-  .clearfix > img {
-    float: left;
-    margin-right: 0.7rem;
   }
 }
 
 /*! RESPONSIVE DESKTOP  */
 @media screen and (min-width: 992px) {
-  .container {
-    max-width: 1450px;
-  }
   .recipe-name {
     font-size: 2.3rem;
   }
@@ -57,8 +57,8 @@
   }
 
   .recipe-video {
-    height: 35vw;
-    flex-grow: 1;
+    width: 70%;
+    max-height: 450px;
   }
 
   .recipe-info {
